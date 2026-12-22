@@ -1,7 +1,3 @@
-### Azul, I’m Kusaila.
-
-I wanted to learn Kabyle from people who speak it. I built [Tiwizi](https://github.com/kabylesystem/tiwizi) around 208,000 sentences and a digitized Kabyle dictionary.
-
 <table>
   <tr>
     <td width="50%" align="center">
