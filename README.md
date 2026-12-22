@@ -57,8 +57,18 @@
 
 ## languages & frameworks
 
-<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,go,py,swift,ts,react,nextjs,threejs,tailwind" alt="c, c++, go, python, swift, typescript, react, next.js, three.js and tailwind"></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,go,py,swift,bash" alt="c, c++, go, python, swift, bash">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,md,svg" alt="javascript, typescript, html, css, markdown, svg">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,tailwind,threejs,gtk" alt="react, next.js, astro, tailwind css, three.js, gtk">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,pytorch" alt="node.js, express, fastapi, flask, django, pytorch">
+</p>
 
 ## tools
 
-<p align="center"><img src="https://skillicons.dev/icons?i=bash,git,github,docker,postgres,sqlite,vercel,vim" alt="bash, git, github, docker, postgres, sqlite, vercel and vim"></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,arch,docker" alt="git, github, github actions, linux, arch linux, docker">
+  <img src="https://skillicons.dev/icons?i=npm,pnpm,bun,vite,webpack,vitest" alt="npm, pnpm, bun, vite, webpack, vitest">
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,prisma,supabase,aws,cloudflare" alt="postgresql, sqlite, prisma, supabase, aws, cloudflare">
+  <img src="https://skillicons.dev/icons?i=vercel,sentry,vim,vscode,godot,blender" alt="vercel, sentry, vim, vs code, godot, blender">
+</p>
