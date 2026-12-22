@@ -9,14 +9,6 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/kabylesystem/recruiting-npc"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/kabylesystem/kabylesystem/main/assets/demos/casting.gif"><img width="520" src="assets/demos/casting.png" alt="driving to a casting call in the 3d game"></picture><br><strong>npc auditions</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/kabylesystem/king-kusaila"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/kabylesystem/kabylesystem/main/assets/demos/king-kusaila.gif"><img width="520" src="assets/demos/king-kusaila.png" alt="the voice assistant’s animated desktop companion"></picture><br><strong>king kusaila</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
       <a href="https://github.com/kabylesystem/skillscope"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/kabylesystem/kabylesystem/main/assets/demos/skillscope-usage.gif"><img width="520" src="assets/demos/skillscope-usage.png" alt="a close-up of the demo skill counts and code-review’s twelve-week usage chart"></picture><br><strong>skillscope</strong></a>
     </td>
     <td width="50%" align="center">
@@ -37,6 +29,11 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/kabylesystem/philosophers"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/kabylesystem/kabylesystem/main/assets/demos/philosophers.gif"><img width="520" src="assets/demos/philosophers.png" alt="thread activity recorded during a five-philosopher run"></picture><br><strong>philosophers</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/kabylesystem/king-kusaila"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/kabylesystem/kabylesystem/main/assets/demos/king-kusaila.gif"><img width="396" src="assets/demos/king-kusaila.png" alt="the voice assistant’s animated desktop companion"></picture><br><strong>king kusaila</strong></a>
     </td>
   </tr>
 </table>
